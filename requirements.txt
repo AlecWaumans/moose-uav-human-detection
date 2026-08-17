@@ -1,0 +1,10 @@
+Pillow
+PyYAML
+tqdm
+pandas
+numpy
+opencv-python
+gdown
+kaggle
+pycocotools
+matplotlib

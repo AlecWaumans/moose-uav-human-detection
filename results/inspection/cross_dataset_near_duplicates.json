@@ -1,0 +1,20 @@
+{
+  "method": "64-bit perceptual hash",
+  "maximum_hamming_distance": 6,
+  "ntut_images": 4069,
+  "small_object_images": 3136,
+  "comparisons": 12760384,
+  "candidate_pairs": 0,
+  "train_test_candidate_pairs": 0,
+  "distance_distribution": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0
+  },
+  "candidates": [],
+  "train_test_candidates": []
+}

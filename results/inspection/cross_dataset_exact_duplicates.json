@@ -1,0 +1,8 @@
+{
+  "total_images_scanned": 7205,
+  "all_duplicate_hash_groups": 0,
+  "cross_dataset_duplicate_groups": 0,
+  "train_test_risk_groups": 0,
+  "cross_dataset_duplicates": [],
+  "train_test_risks": []
+}

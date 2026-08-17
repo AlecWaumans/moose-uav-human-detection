@@ -1,0 +1,160 @@
+{
+  "dataset": "NTUT COCO",
+  "overall_valid": true,
+  "leakage_errors": [],
+  "splits": [
+    {
+      "split": "train",
+      "images": 2105,
+      "annotations": 43533,
+      "sequences": {
+        "peoplepegia": 608,
+        "people_0043": 515,
+        "people_0042": 497,
+        "people_0085": 132,
+        "people_0008": 257,
+        "people_0049": 96
+      },
+      "image_dimensions": {
+        "1920x1080": 2105
+      },
+      "statistics": {
+        "bbox_width_px": {
+          "min": 1.0003199999999879,
+          "median": 12.0,
+          "p95": 44.000639999999976,
+          "max": 103.00031999999999
+        },
+        "bbox_height_px": {
+          "min": 1.0000800000000254,
+          "median": 12.99995999999993,
+          "p95": 61.999559999999974,
+          "max": 129.9996
+        },
+        "normalized_bbox_area": {
+          "min": 4.824460000000064e-07,
+          "median": 6.944375000000175e-05,
+          "p95": 0.0013529273303999998,
+          "max": 0.005503956519999998
+        },
+        "boxes_per_image": {
+          "min": 2,
+          "median": 13,
+          "max": 66
+        }
+      },
+      "missing_files": [],
+      "broken_symlinks": [],
+      "zero_box_images": [],
+      "orphan_annotations": [],
+      "invalid_bbox": [],
+      "out_of_bounds": [],
+      "area_mismatch": [],
+      "duplicate_boxes": [],
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    {
+      "split": "val",
+      "images": 598,
+      "annotations": 8917,
+      "sequences": {
+        "people_0007": 543,
+        "ppl_2": 55
+      },
+      "image_dimensions": {
+        "1920x1080": 543,
+        "2530x1424": 55
+      },
+      "statistics": {
+        "bbox_width_px": {
+          "min": 3.9993600000000242,
+          "median": 13.000320000000045,
+          "p95": 19.000320000000045,
+          "max": 36.0
+        },
+        "bbox_height_px": {
+          "min": 4.00032,
+          "median": 11.999879999999962,
+          "p95": 17.000280000000004,
+          "max": 33.99942400000009
+        },
+        "normalized_bbox_area": {
+          "min": 1.4468750000000587e-05,
+          "median": 6.94437500000011e-05,
+          "p95": 0.00012212434499999985,
+          "max": 0.00022425179400000059
+        },
+        "boxes_per_image": {
+          "min": 1,
+          "median": 10.0,
+          "max": 40
+        }
+      },
+      "missing_files": [],
+      "broken_symlinks": [],
+      "zero_box_images": [],
+      "orphan_annotations": [],
+      "invalid_bbox": [],
+      "out_of_bounds": [],
+      "area_mismatch": [],
+      "duplicate_boxes": [],
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    {
+      "split": "test",
+      "images": 433,
+      "annotations": 9250,
+      "sequences": {
+        "people_0050": 91,
+        "ppl": 96,
+        "ppl_3": 128,
+        "ppl_4": 118
+      },
+      "image_dimensions": {
+        "1920x1080": 91,
+        "2530x1424": 224,
+        "3840x2160": 118
+      },
+      "statistics": {
+        "bbox_width_px": {
+          "min": 6.0,
+          "median": 16.999069999999847,
+          "p95": 28.998859999999922,
+          "max": 81.99935999999991
+        },
+        "bbox_height_px": {
+          "min": 4.999664000000166,
+          "median": 22.999680000000012,
+          "p95": 52.999919999999975,
+          "max": 138.00024
+        },
+        "normalized_bbox_area": {
+          "min": 7.596441000000111e-06,
+          "median": 0.00013165532400000288,
+          "p95": 0.0005304961419999936,
+          "max": 0.0013642857059999985
+        },
+        "boxes_per_image": {
+          "min": 2,
+          "median": 12,
+          "max": 63
+        }
+      },
+      "missing_files": [],
+      "broken_symlinks": [],
+      "zero_box_images": [],
+      "orphan_annotations": [],
+      "invalid_bbox": [],
+      "out_of_bounds": [],
+      "area_mismatch": [],
+      "duplicate_boxes": [],
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    }
+  ]
+}

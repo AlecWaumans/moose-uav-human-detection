@@ -1,0 +1,88 @@
+{
+  "model": {
+    "name": "YOLOX-S MOOSE EXP01",
+    "task": "aerial person detection",
+    "num_classes": 1,
+    "classes": [
+      "person"
+    ],
+    "best_epoch": 295,
+    "best_moose_val_ap50_95": 0.11954898086854909
+  },
+  "files": {
+    "pytorch": {
+      "file": "yolox_s_moose_exp01_best.pth",
+      "sha256": "67a05fa5a33f23460a4f57a689c489c9fe4c5a7b14ffeb85bc15470a360d5816"
+    },
+    "onnx": {
+      "file": "yolox_s_moose_exp01_640.onnx",
+      "sha256": "1e46ae989a0fdc98519e8037f5ddcd1bb89c4d315fed78ccd95fe137981bb0f2",
+      "opset": 11
+    }
+  },
+  "input": {
+    "name": "images",
+    "shape": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "dtype": "float32",
+    "channel_order": "BGR",
+    "layout": "NCHW",
+    "pixel_range": "0-255",
+    "normalization": "none",
+    "resize": "keep aspect ratio",
+    "padding_value": 114
+  },
+  "output": {
+    "name": "output",
+    "shape": [
+      1,
+      8400,
+      6
+    ],
+    "decoded_inside_onnx": false,
+    "nms_inside_onnx": false,
+    "fields": [
+      "raw_x",
+      "raw_y",
+      "raw_w",
+      "raw_h",
+      "objectness",
+      "person_class_score"
+    ]
+  },
+  "postprocessing": {
+    "decode": "YOLOX grid/stride decode required",
+    "score": "objectness * person_class_score",
+    "nms_iou": 0.65,
+    "evaluation_confidence": 0.01,
+    "example_operational_confidence": 0.3
+  },
+  "onnx_equivalence": {
+    "verified": true,
+    "pytorch_shape": [
+      1,
+      8400,
+      6
+    ],
+    "onnx_shape": [
+      1,
+      8400,
+      6
+    ],
+    "max_abs_error": 3.45707e-05,
+    "mean_abs_error": 7.151e-07,
+    "rmse": 1.6129e-06,
+    "allclose_rtol": 0.001,
+    "allclose_atol": 0.0001
+  },
+  "limitations": [
+    "Strong domain shift observed between some UAV sequences.",
+    "Performance depends strongly on person scale and scene.",
+    "Very small or distant persons remain difficult at 640x640.",
+    "Model is a proof-of-concept detector, not safety-critical."
+  ]
+}

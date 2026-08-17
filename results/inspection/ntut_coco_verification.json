@@ -1,0 +1,153 @@
+{
+  "dataset": "NTUT COCO",
+  "overall_valid": true,
+  "leakage_errors": [],
+  "splits": [
+    {
+      "split": "train",
+      "images": 1596,
+      "annotations": 21885,
+      "sequences": {
+        "Drone_005": 740,
+        "Drone_031": 485,
+        "Drone_049": 371
+      },
+      "image_dimensions": {
+        "3840x2160": 1596
+      },
+      "statistics": {
+        "bbox_width_px": {
+          "min": 12.712517,
+          "median": 57.06103899999971,
+          "p95": 114.42827500000021,
+          "max": 590.2155579999999
+        },
+        "bbox_height_px": {
+          "min": 18.0,
+          "median": 98.78694200000001,
+          "p95": 176.97358339999994,
+          "max": 629.7266930000001
+        },
+        "normalized_bbox_area": {
+          "min": 7.351658741913655e-05,
+          "median": 0.0006779076406563126,
+          "p95": 0.002115275089821289,
+          "max": 0.03811809281728236
+        },
+        "boxes_per_image": {
+          "min": 1,
+          "median": 3.0,
+          "max": 69
+        }
+      },
+      "missing_files": [],
+      "broken_symlinks": [],
+      "zero_box_images": [],
+      "orphan_annotations": [],
+      "invalid_bbox": [],
+      "out_of_bounds": [],
+      "area_mismatch": [],
+      "duplicate_boxes": [],
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    {
+      "split": "val",
+      "images": 541,
+      "annotations": 3975,
+      "sequences": {
+        "Drone_023": 541
+      },
+      "image_dimensions": {
+        "3840x2160": 541
+      },
+      "statistics": {
+        "bbox_width_px": {
+          "min": 26.464506999999912,
+          "median": 66.16126799999984,
+          "p95": 103.2115780000002,
+          "max": 145.55479000000003
+        },
+        "bbox_height_px": {
+          "min": 31.76470599999999,
+          "median": 97.94117699999993,
+          "p95": 140.29411800000003,
+          "max": 206.47058900000002
+        },
+        "normalized_bbox_area": {
+          "min": 0.00016469372236607466,
+          "median": 0.0007981311018444941,
+          "p95": 0.0013817644767807787,
+          "max": 0.00270097701898079
+        },
+        "boxes_per_image": {
+          "min": 1,
+          "median": 8,
+          "max": 15
+        }
+      },
+      "missing_files": [],
+      "broken_symlinks": [],
+      "zero_box_images": [],
+      "orphan_annotations": [],
+      "invalid_bbox": [],
+      "out_of_bounds": [],
+      "area_mismatch": [],
+      "duplicate_boxes": [],
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    {
+      "split": "test",
+      "images": 1932,
+      "annotations": 15678,
+      "sequences": {
+        "Drone_004": 506,
+        "Drone_014": 720,
+        "Drone_024": 281,
+        "Drone_050": 425
+      },
+      "image_dimensions": {
+        "3840x2160": 1932
+      },
+      "statistics": {
+        "bbox_width_px": {
+          "min": 11.516445000000203,
+          "median": 57.305195000000026,
+          "p95": 133.16030575000025,
+          "max": 995.065472
+        },
+        "bbox_height_px": {
+          "min": 24.22434000000021,
+          "median": 138.0,
+          "p95": 421.34620964999993,
+          "max": 2160.0
+        },
+        "normalized_bbox_area": {
+          "min": 7.856372796820878e-05,
+          "median": 0.0008691859506949849,
+          "p95": 0.006499287835945284,
+          "max": 0.25849650673870406
+        },
+        "boxes_per_image": {
+          "min": 1,
+          "median": 5.0,
+          "max": 30
+        }
+      },
+      "missing_files": [],
+      "broken_symlinks": [],
+      "zero_box_images": [],
+      "orphan_annotations": [],
+      "invalid_bbox": [],
+      "out_of_bounds": [],
+      "area_mismatch": [],
+      "duplicate_boxes": [],
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    }
+  ]
+}

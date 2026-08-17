@@ -1,0 +1,447 @@
+# Dataset provenance and validation manifest for the
+# MOOSE UAV Human Detection project.
+#
+# This file records:
+# - original dataset provenance;
+# - published source statistics;
+# - statistics observed during local processing;
+# - annotation conversion decisions;
+# - cleaning and validation results;
+# - leakage-prevention policy;
+# - licensing / redistribution constraints.
+#
+# Raw datasets are intentionally not version-controlled.
+# This manifest provides traceability without redistributing source data.
+
+
+# ============================================================
+# Project-level target definition
+# ============================================================
+
+project:
+  name: MOOSE UAV Human Detection
+
+  # All source datasets are ultimately converted to one canonical
+  # COCO detection category.
+  canonical_class:
+    id: 1
+    name: person
+
+
+# ============================================================
+# Dataset sources
+# ============================================================
+
+datasets:
+
+  # ==========================================================
+  # NTUT
+  # ==========================================================
+
+  ntut:
+    name: NTUT 4K Drone Photo Dataset for Human Detection
+
+    source:
+      # Dataset acquisition source used for this project.
+      url: https://www.kaggle.com/datasets/kuantinglai/ntut-4k-drone-photo-dataset-for-human-detection
+
+    # Statistics reported by the dataset source before any
+    # project-specific filtering or annotation conversion.
+    published_statistics:
+      images: 4095
+      annotated_objects: 50553
+      classes: 12
+      unlabeled_images: 26
+
+    # Statistics measured by the MOOSE preparation pipeline.
+    #
+    # Keeping published and observed values separately makes it
+    # possible to audit differences introduced during cleaning.
+    observed_statistics:
+      images_raw: 4095
+
+      # 26 images without usable annotations are excluded.
+      images_used: 4069
+      images_excluded_unannotated: 26
+
+      # Raw VoTT CSV contains annotation rows that do not all resolve
+      # to usable image/annotation records.
+      raw_csv_rows: 52725
+      resolved_csv_rows: 50553
+      unmatched_csv_rows: 2172
+
+      # Final number of unified person boxes after label grouping,
+      # cleaning and conversion.
+      final_person_boxes: 41538
+
+      # Final leakage-safe NTUT sequence split.
+      processed_split:
+
+        train:
+          images: 1596
+          annotations: 21885
+
+        val:
+          images: 541
+          annotations: 3975
+
+        test:
+          images: 1932
+          annotations: 15678
+
+    # --------------------------------------------------------
+    # Source annotation structure
+    # --------------------------------------------------------
+
+    annotation_structure:
+      format: VoTT CSV
+
+      columns:
+        - image
+        - xmin
+        - ymin
+        - xmax
+        - ymax
+        - label
+
+      # NTUT source labels describe human behavior rather than
+      # independent detection classes for the MOOSE use case.
+      behavior_labels:
+        - walk
+        - stand
+        - riding
+        - sit
+        - push
+        - watchphone
+        - baseball
+        - soccer
+
+      # Occlusion information can appear as additional labels on the
+      # same physical person bounding box.
+      occlusion_labels:
+        - block25
+        - block50
+        - block75
+
+      # Some source annotations also contain person identity labels.
+      identity_labels:
+        pattern: "id_XXX"
+
+      # MOOSE collapses the source label semantics into one canonical
+      # person-detection target while preserving useful metadata.
+      conversion:
+        target_class: person
+
+        # Rows belonging to the same image and exact bounding box are
+        # grouped so behavior/occlusion/identity metadata does not
+        # create duplicate person detections.
+        strategy: group_rows_by_image_and_identical_bbox
+
+        multiple_labels_same_bbox: merge
+
+        # CSV entries that cannot be matched to a valid image are not
+        # converted into malformed COCO annotations.
+        unmatched_csv_rows: ignore
+
+        # Images with no usable target annotation are excluded.
+        unannotated_images: exclude
+
+    # --------------------------------------------------------
+    # Cleaning
+    # --------------------------------------------------------
+
+    cleaning:
+
+      # Boxes touching or crossing image boundaries were identified
+      # automatically and manually reviewed.
+      clipped_boxes_detected: 403
+
+      # Three inspected boxes were determined not to represent valid
+      # human targets and were removed.
+      manual_annotations_removed: 3
+
+    # --------------------------------------------------------
+    # Validation
+    # --------------------------------------------------------
+
+    annotation_validation:
+
+      # Bounding-box placement was inspected visually on sample images.
+      visual_bbox_validation: passed
+
+      # Final annotations were checked for valid COCO structure.
+      coco_structure_validation: passed
+
+      # Sequence partitioning was checked for train/val/test leakage.
+      anti_leakage_validation: passed
+
+      # Clipped annotations requiring human review were inspected.
+      manual_clipping_review: passed
+
+    # --------------------------------------------------------
+    # Leakage prevention
+    # --------------------------------------------------------
+
+    leakage_policy:
+
+      # NTUT images originate from UAV video sequences. Neighboring
+      # frames may therefore be almost identical.
+      source_is_video_frames: true
+
+      # Random frame-level splitting would create an unrealistic
+      # evaluation by leaking similar neighboring frames.
+      random_image_split_allowed: false
+
+      # Entire Drone_xxx videos are treated as the atomic split unit.
+      split_unit: source_video
+
+      train_sequences:
+        - Drone_005
+        - Drone_031
+        - Drone_049
+
+      validation_sequences:
+        - Drone_023
+
+      # Frozen test sequences are never used for checkpoint selection
+      # or hyperparameter tuning.
+      frozen_test_sequences:
+        - Drone_004
+        - Drone_014
+        - Drone_024
+        - Drone_050
+
+    # --------------------------------------------------------
+    # Licensing / publication policy
+    # --------------------------------------------------------
+
+    license:
+
+      # No sufficiently clear redistribution / usage terms were
+      # established during this project.
+      status: unknown
+
+      note: >
+        Do not redistribute the NTUT source data or publicly release
+        derived trained-model artifacts until the applicable usage and
+        redistribution terms have been clarified.
+
+    # Cleaning, conversion and split definition are complete and should
+    # no longer change for EXP01.
+    status: validated_and_locked
+
+
+  # ==========================================================
+  # Small Object Aerial Person
+  # ==========================================================
+
+  small_object_aerial_person:
+    name: Small Object Aerial Person Detection Dataset
+
+    source:
+      provider: University of Cyprus
+      zenodo_record: 7740081
+
+    license:
+      type: CC BY 4.0
+
+    # --------------------------------------------------------
+    # Published dataset statistics
+    # --------------------------------------------------------
+
+    published_statistics:
+      images: 3136
+      annotations: 61708
+
+      original_split:
+
+        train:
+          images: 2092
+          annotations: 40687
+
+        val:
+          images: 523
+          annotations: 10589
+
+        test:
+          images: 521
+          annotations: 10432
+
+    # --------------------------------------------------------
+    # Available source formats
+    # --------------------------------------------------------
+
+    source_formats:
+      images: JPG
+
+      annotations:
+        - YOLO
+        - VOC
+        - COCO
+
+    # --------------------------------------------------------
+    # Source-format validation
+    # --------------------------------------------------------
+
+    source_validation:
+
+      # YOLO annotations were found to be complete and usable and are
+      # therefore treated as the authoritative annotation source.
+      yolo:
+        status: valid
+        images_with_labels: 3136
+        missing_labels: 0
+        malformed_rows: 0
+
+        classes:
+          0: people
+
+      # Dataset-provided COCO annotations are intentionally not used.
+      #
+      # Although image IDs are unique, file_name entries are corrupted
+      # and repeatedly reference the same image inside each split.
+      coco:
+        status: unusable
+
+        reason: >
+          Each source split contains unique image IDs but all image entries
+          reference the same file_name inside that split.
+
+    # --------------------------------------------------------
+    # Leakage analysis
+    # --------------------------------------------------------
+
+    leakage_analysis:
+
+      # The original dataset Train / Valid / Test split cannot be used
+      # as an independent evaluation split.
+      original_split_usable: false
+
+      reason: >
+        All 12 inferred source sequences occur in Train, Valid and Test,
+        producing sequence-level data leakage.
+
+      # MOOSE therefore groups complete source sequences.
+      split_unit: source_sequence
+      random_image_split_allowed: false
+
+    # --------------------------------------------------------
+    # Final MOOSE sequence split
+    # --------------------------------------------------------
+
+    final_split:
+
+      train:
+        sequences:
+          - peoplepegia
+          - people_0043
+          - people_0042
+          - people_0008
+          - people_0085
+          - people_0049
+
+        images: 2105
+        annotations: 43533
+
+      val:
+        sequences:
+          - people_0007
+          - ppl_2
+
+        images: 598
+        annotations: 8917
+
+      # Frozen independent test sequences.
+      test:
+        sequences:
+          - ppl_3
+          - ppl_4
+          - ppl
+          - people_0050
+
+        images: 433
+        annotations: 9250
+
+    # --------------------------------------------------------
+    # Cleaning
+    # --------------------------------------------------------
+
+    cleaning:
+
+      # Exact duplicate target boxes removed during COCO preparation.
+      duplicate_annotations_removed: 6
+
+      # Boundary-touching / clipped annotations discovered during audit.
+      clipped_boxes_detected: 30
+
+      # Manual review confirmed that most clipped boxes still
+      # represented legitimate person annotations.
+      clipped_boxes_visually_valid: 28
+
+      # Two annotations were determined invalid and removed.
+      invalid_clipped_annotations_removed: 2
+
+    # --------------------------------------------------------
+    # Validation
+    # --------------------------------------------------------
+
+    annotation_validation:
+      visual_bbox_validation: passed
+      coco_structure_validation: passed
+      duplicate_bbox_validation: passed
+      anti_leakage_validation: passed
+      clipping_manual_review: passed
+
+    # --------------------------------------------------------
+    # Processed output
+    # --------------------------------------------------------
+
+    processed_output:
+
+      # Unified format consumed by the MOOSE training pipeline.
+      format: COCO
+      class_id: 1
+      class_name: person
+
+      # Generated locally and ignored by Git.
+      path: datasets/processed/small_object_aerial_person_coco
+
+    status: validated_and_locked
+
+
+  # ==========================================================
+  # VisDrone
+  # ==========================================================
+  #
+  # VisDrone was considered as a possible additional benchmark or
+  # supplementary source but is not part of the EXP01 training set.
+
+  visdrone:
+    name: VisDrone2019-DET
+
+    official_repository:
+      url: https://github.com/VisDrone/VisDrone-Dataset
+
+    # Classes potentially relevant to the MOOSE person-detection task.
+    relevant_classes:
+      - pedestrian
+      - people
+
+    usage:
+
+      # Not used in MOOSE EXP01 training.
+      primary_training_dataset: false
+
+      # Retained as a possible future independent benchmark.
+      potential_benchmark: true
+
+      # Could potentially be used by a future experiment subject to
+      # its non-commercial licensing restrictions.
+      potential_supplementary_training: true
+
+    license:
+      reported_by_aiskyeye: CC-BY-NC-SA-3.0
+      commercial_use: prohibited
+
+    # No VisDrone data was acquired or incorporated into EXP01.
+    status: optional_not_downloaded

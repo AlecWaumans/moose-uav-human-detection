@@ -1,0 +1,105 @@
+# Sequence-aware split for the Small Object Aerial Person dataset.
+#
+# The dataset's original Train / Valid / Test organization is not used
+# because sequence inspection showed that all inferred source sequences
+# overlap across the original partitions.
+#
+# MOOSE therefore rebuilds the split at source-sequence level.
+
+dataset: small_object_aerial_person
+
+
+# ============================================================
+# Target representation
+# ============================================================
+
+target:
+
+  # MOOSE converts the source annotations into one unified COCO
+  # person-detection representation.
+  format: coco
+
+  # Final COCO category.
+  class_id: 1
+  class_name: person
+
+
+# ============================================================
+# Sequence split
+# ============================================================
+
+splits:
+
+  train:
+    sequences:
+      - peoplepegia
+      - people_0043
+      - people_0042
+      - people_0008
+      - people_0085
+      - people_0049
+
+  val:
+    sequences:
+      - people_0007
+      - ppl_2
+
+  # Frozen independent test sequences.
+  test:
+    sequences:
+      - ppl_3
+      - ppl_4
+      - ppl
+      - people_0050
+
+
+# ============================================================
+# Annotation conversion
+# ============================================================
+
+annotation_policy:
+
+  # The original YOLO annotations are used as the authoritative source
+  # because the dataset-provided COCO JSON file names were found to be
+  # corrupted during inspection.
+  source_format: yolo
+
+  # Source YOLO class 0 corresponds to person.
+  source_class_id: 0
+
+  # MOOSE converts that class to COCO category ID 1.
+  target_class_id: 1
+  target_class_name: person
+
+
+# ============================================================
+# Leakage prevention
+# ============================================================
+
+leakage_policy:
+
+  # Random image-level splitting is forbidden because multiple images
+  # originate from the same underlying aerial sequence.
+  random_image_split_allowed: false
+
+  # Complete source sequences are used as split units.
+  split_unit: source_sequence
+
+  # One sequence may belong to exactly one partition.
+  keep_sequence_in_single_split: true
+
+
+# ============================================================
+# Dataset-specific decisions
+# ============================================================
+
+notes:
+
+  # Sequence inspection showed that the source dataset's original
+  # partitions are not sufficiently independent for this experiment.
+  - Original dataset Train/Valid/Test split is not used because all 12 inferred sequences overlap across the original splits.
+
+  # MOOSE rebuilds COCO annotations from the valid YOLO source instead.
+  - Dataset-provided COCO JSON files are not used because their file_name fields are corrupted.
+
+  - YOLO annotations are used as the annotation source.

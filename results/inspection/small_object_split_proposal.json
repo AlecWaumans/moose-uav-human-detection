@@ -1,0 +1,157 @@
+{
+  "dataset": "small_object_aerial_person",
+  "policy": "sequence_grouped_no_leakage",
+  "target_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "splits": {
+    "train": {
+      "sequences": [
+        "people_0008",
+        "people_0042",
+        "people_0043",
+        "people_0049",
+        "people_0050",
+        "peoplepegia",
+        "ppl_4"
+      ],
+      "images": 2182,
+      "boxes": 43755,
+      "image_ratio": 0.6957908163265306,
+      "box_ratio": 0.7090652751669152
+    },
+    "val": {
+      "sequences": [
+        "people_0007"
+      ],
+      "images": 543,
+      "boxes": 8343,
+      "image_ratio": 0.17315051020408162,
+      "box_ratio": 0.13520127049977312
+    },
+    "test": {
+      "sequences": [
+        "people_0085",
+        "ppl",
+        "ppl_2",
+        "ppl_3"
+      ],
+      "images": 411,
+      "boxes": 9610,
+      "image_ratio": 0.13105867346938777,
+      "box_ratio": 0.15573345433331173
+    }
+  },
+  "sequence_statistics": {
+    "people_0007": {
+      "images": 543,
+      "boxes": 8343,
+      "original_source_splits": [
+        "Test",
+        "Train",
+        "Valid"
+      ]
+    },
+    "people_0050": {
+      "images": 91,
+      "boxes": 5503,
+      "original_source_splits": [
+        "Test",
+        "Train",
+        "Valid"
+      ]
+    },
+    "ppl": {
+      "images": 96,
+      "boxes": 1883,
+      "original_source_splits": [
+        "Test",
+        "Train",
+        "Valid"
+      ]
+    },
+    "peoplepegia": {
+      "images": 608,
+      "boxes": 4905,
+      "original_source_splits": [
+        "Test",
+        "Train",
+        "Valid"
+      ]
+    },
+    "people_0043": {
+      "images": 515,
+      "boxes": 5894,
+      "original_source_splits": [
+        "Test",
+        "Train",
+        "Valid"
+      ]
+    },
+    "people_0042": {
+      "images": 497,
+      "boxes": 11380,
+      "original_source_splits": [
+        "Test",
+        "Train",
+        "Valid"
+      ]
+    },
+    "people_0085": {
+      "images": 132,
+      "boxes": 6621,
+      "original_source_splits": [
+        "Test",
+        "Train",
+        "Valid"
+      ]
+    },
+    "ppl_2": {
+      "images": 55,
+      "boxes": 574,
+      "original_source_splits": [
+        "Test",
+        "Train",
+        "Valid"
+      ]
+    },
+    "people_0008": {
+      "images": 257,
+      "boxes": 9970,
+      "original_source_splits": [
+        "Test",
+        "Train",
+        "Valid"
+      ]
+    },
+    "people_0049": {
+      "images": 96,
+      "boxes": 4767,
+      "original_source_splits": [
+        "Test",
+        "Train",
+        "Valid"
+      ]
+    },
+    "ppl_3": {
+      "images": 128,
+      "boxes": 532,
+      "original_source_splits": [
+        "Test",
+        "Train",
+        "Valid"
+      ]
+    },
+    "ppl_4": {
+      "images": 118,
+      "boxes": 1336,
+      "original_source_splits": [
+        "Test",
+        "Train",
+        "Valid"
+      ]
+    }
+  }
+}

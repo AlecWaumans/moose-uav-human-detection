@@ -1,0 +1,132 @@
+[
+  {
+    "sequence": "Drone_004",
+    "split": "test",
+    "path": "datasets/raw/ntut/ntut_drone_test/ntut_drone_test/Drone_004/vott-csv-export/Drone_004.mp4_t-2.5.jpg"
+  },
+  {
+    "sequence": "Drone_024",
+    "split": "test",
+    "path": "datasets/raw/ntut/ntut_drone_test/ntut_drone_test/Drone_024/vott-csv-export/Drone_009.mp4_t-0.jpg"
+  },
+  {
+    "sequence": "Drone_024",
+    "split": "test",
+    "path": "datasets/raw/ntut/ntut_drone_test/ntut_drone_test/Drone_024/vott-csv-export/Drone_024.mp4_t-0.833333.jpg"
+  },
+  {
+    "sequence": "Drone_024",
+    "split": "test",
+    "path": "datasets/raw/ntut/ntut_drone_test/ntut_drone_test/Drone_024/vott-csv-export/Drone_024.mp4_t-3.166667.jpg"
+  },
+  {
+    "sequence": "Drone_024",
+    "split": "test",
+    "path": "datasets/raw/ntut/ntut_drone_test/ntut_drone_test/Drone_024/vott-csv-export/Drone_024.mp4_t-3.5.jpg"
+  },
+  {
+    "sequence": "Drone_024",
+    "split": "test",
+    "path": "datasets/raw/ntut/ntut_drone_test/ntut_drone_test/Drone_024/vott-csv-export/Drone_024.mp4_t-6.5.jpg"
+  },
+  {
+    "sequence": "Drone_024",
+    "split": "test",
+    "path": "datasets/raw/ntut/ntut_drone_test/ntut_drone_test/Drone_024/vott-csv-export/Drone_024.mp4_t-6.833333.jpg"
+  },
+  {
+    "sequence": "Drone_023",
+    "split": "train",
+    "path": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_023/vott-csv-export/Drone_023.mp4_t-64.333333.jpg"
+  },
+  {
+    "sequence": "Drone_023",
+    "split": "train",
+    "path": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_023/vott-csv-export/Drone_023.mp4_t-64.833333.jpg"
+  },
+  {
+    "sequence": "Drone_023",
+    "split": "train",
+    "path": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_023/vott-csv-export/Drone_023.mp4_t-65.333333.jpg"
+  },
+  {
+    "sequence": "Drone_023",
+    "split": "train",
+    "path": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_023/vott-csv-export/Drone_023.mp4_t-65.833333.jpg"
+  },
+  {
+    "sequence": "Drone_023",
+    "split": "train",
+    "path": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_023/vott-csv-export/Drone_023.mp4_t-66.333333.jpg"
+  },
+  {
+    "sequence": "Drone_023",
+    "split": "train",
+    "path": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_023/vott-csv-export/Drone_023.mp4_t-66.833333.jpg"
+  },
+  {
+    "sequence": "Drone_023",
+    "split": "train",
+    "path": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_023/vott-csv-export/Drone_023.mp4_t-80.5.jpg"
+  },
+  {
+    "sequence": "Drone_023",
+    "split": "train",
+    "path": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_023/vott-csv-export/Drone_023.mp4_t-82.166667.jpg"
+  },
+  {
+    "sequence": "Drone_049",
+    "split": "train",
+    "path": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_049/vott-csv-export/Drone_049.mp4_t-0.166667.jpg"
+  },
+  {
+    "sequence": "Drone_049",
+    "split": "train",
+    "path": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_049/vott-csv-export/Drone_049.mp4_t-0.333333.jpg"
+  },
+  {
+    "sequence": "Drone_049",
+    "split": "train",
+    "path": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_049/vott-csv-export/Drone_049.mp4_t-0.jpg"
+  },
+  {
+    "sequence": "Drone_049",
+    "split": "train",
+    "path": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_049/vott-csv-export/Drone_049.mp4_t-2.5.jpg"
+  },
+  {
+    "sequence": "Drone_049",
+    "split": "train",
+    "path": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_049/vott-csv-export/Drone_049.mp4_t-4.333333.jpg"
+  },
+  {
+    "sequence": "Drone_049",
+    "split": "train",
+    "path": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_049/vott-csv-export/Drone_049.mp4_t-4.5.jpg"
+  },
+  {
+    "sequence": "Drone_049",
+    "split": "train",
+    "path": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_049/vott-csv-export/Drone_049.mp4_t-4.666667.jpg"
+  },
+  {
+    "sequence": "Drone_049",
+    "split": "train",
+    "path": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_049/vott-csv-export/Drone_049.mp4_t-4.833333.jpg"
+  },
+  {
+    "sequence": "Drone_049",
+    "split": "train",
+    "path": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_049/vott-csv-export/Drone_049.mp4_t-5.166667.jpg"
+  },
+  {
+    "sequence": "Drone_049",
+    "split": "train",
+    "path": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_049/vott-csv-export/Drone_049.mp4_t-5.jpg"
+  },
+  {
+    "sequence": "Drone_049",
+    "split": "train",
+    "path": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_049/vott-csv-export/Drone_049.mp4_t-97.166667.jpg"
+  }
+]

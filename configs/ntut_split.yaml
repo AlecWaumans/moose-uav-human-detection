@@ -1,0 +1,101 @@
+# NTUT sequence-aware split used by MOOSE v1.
+#
+# UAV video frames from the same Drone_xxx source sequence are kept
+# together to prevent near-identical neighboring frames from leaking
+# between training, validation and test partitions.
+
+dataset: ntut
+
+target:
+  # Final unified annotation format used by MOOSE.
+  format: coco
+
+  # COCO category ID. This is distinct from the model's internal
+  # zero-based class index, where person is class 0.
+  class_id: 1
+  class_name: person
+
+
+# ============================================================
+# Sequence split
+# ============================================================
+
+splits:
+
+  train:
+    sequences:
+      - Drone_005
+      - Drone_031
+      - Drone_049
+
+  val:
+    sequences:
+      - Drone_023
+
+  # Frozen NTUT test sequences.
+  #
+  # These sequences are never used for checkpoint selection,
+  # hyperparameter tuning or augmentation decisions.
+  test:
+    sequences:
+      - Drone_004
+      - Drone_014
+      - Drone_024
+      - Drone_050
+
+
+# ============================================================
+# Annotation handling
+# ============================================================
+
+annotation_policy:
+
+  # Annotation references whose image cannot be resolved are ignored
+  # instead of creating invalid COCO records.
+  missing_image_reference:
+    action: ignore
+
+  # Images without a usable person annotation are not included in the
+  # person-detection dataset.
+  image_without_annotation:
+    action: exclude
+
+  # Multiple source labels attached to exactly the same bounding box
+  # are consolidated into one detection target.
+  multiple_labels_same_bbox:
+    action: merge
+
+  # All resolved human bounding boxes are mapped to the unified
+  # MOOSE target category: person.
+  target_class:
+    action: map_all_resolved_human_boxes_to_person
+
+  # Preserve original source labels as metadata for traceability even
+  # though the detector itself is trained as a single-class model.
+  preserve_original_labels:
+    enabled: true
+    field: source_labels
+
+
+# ============================================================
+# Leakage prevention
+# ============================================================
+
+leakage_policy:
+
+  # Random frame-level splitting is forbidden because neighboring UAV
+  # frames can be visually almost identical.
+  random_image_split:
+    allowed: false
+
+  # The atomic split unit is the complete source video sequence.
+  split_unit:
+    type: source_video
+
+  # Test remains immutable once defined.
+  frozen_test:
+    enabled: true
+
+  notes:
+    - Train, validation and test must never share a Drone_xxx sequence.
+    - Original NTUT test sequences are preserved as the final NTUT test set.

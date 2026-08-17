@@ -1,0 +1,4716 @@
+[
+  {
+    "sequence": "Drone_004",
+    "split": "test",
+    "source": "datasets/raw/ntut/ntut_drone_test/ntut_drone_test/Drone_004/vott-csv-export/Drone_004.mp4_t-101.166667.jpg",
+    "visualization": "results/inspection/ntut_visuals/test/Drone_004/Drone_004.mp4_t-101.166667.jpg",
+    "unique_boxes": 1,
+    "boxes": [
+      {
+        "bbox": [
+          559.157895,
+          1648.009387,
+          661.557874,
+          1742.803738
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_004",
+    "split": "test",
+    "source": "datasets/raw/ntut/ntut_drone_test/ntut_drone_test/Drone_004/vott-csv-export/Drone_004.mp4_t-11.5.jpg",
+    "visualization": "results/inspection/ntut_visuals/test/Drone_004/Drone_004.mp4_t-11.5.jpg",
+    "unique_boxes": 2,
+    "boxes": [
+      {
+        "bbox": [
+          2191.715089,
+          1278.0,
+          2296.082474,
+          1396.8
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2234.901593,
+          1432.8,
+          2314.076851,
+          1558.8
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_004",
+    "split": "test",
+    "source": "datasets/raw/ntut/ntut_drone_test/ntut_drone_test/Drone_004/vott-csv-export/Drone_004.mp4_t-60.5.jpg",
+    "visualization": "results/inspection/ntut_visuals/test/Drone_004/Drone_004.mp4_t-60.5.jpg",
+    "unique_boxes": 7,
+    "boxes": [
+      {
+        "bbox": [
+          1918.200562,
+          1990.8,
+          1982.980319,
+          2106.0
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1839.025305,
+          2052.0,
+          1900.206186,
+          2134.8
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2803.523899,
+          1508.4,
+          2897.094658,
+          1594.8
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1547.516401,
+          824.4,
+          1619.493908,
+          900.0
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1507.928772,
+          842.4,
+          1565.510778,
+          925.2
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1259.606373,
+          885.6,
+          1320.787254,
+          986.4
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1907.403936,
+          572.4,
+          1975.782568,
+          662.4
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_014",
+    "split": "test",
+    "source": "datasets/raw/ntut/ntut_drone_test/ntut_drone_test/Drone_014/vott-csv-export/Drone_014.mp4_t-24.666667.jpg",
+    "visualization": "results/inspection/ntut_visuals/test/Drone_014/Drone_014.mp4_t-24.666667.jpg",
+    "unique_boxes": 18,
+    "boxes": [
+      {
+        "bbox": [
+          3596.875732,
+          1281.210938,
+          3677.959419,
+          1509.821884
+        ],
+        "labels": [
+          "id_026"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1554.21228,
+          1392.662842,
+          1611.693939,
+          1603.743027
+        ],
+        "labels": [
+          "id_028"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1901.754639,
+          1375.883301,
+          1978.161598,
+          1619.96109
+        ],
+        "labels": [
+          "id_029"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1991.50354,
+          1433.221069,
+          2050.663525,
+          1643.341019
+        ],
+        "labels": [
+          "id_030"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          634.510193,
+          1379.813965,
+          698.510193,
+          1616.813965
+        ],
+        "labels": [
+          "id_031"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1803.684082,
+          1229.931274,
+          1844.860546,
+          1312.284203
+        ],
+        "labels": [
+          "id_034"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2996.850342,
+          1367.899414,
+          3062.167755,
+          1584.122574
+        ],
+        "labels": [
+          "id_037"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3115.682861,
+          1320.26355,
+          3175.682854,
+          1577.263519
+        ],
+        "labels": [
+          "id_038"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1486.387207,
+          1304.418335,
+          1524.590687,
+          1459.354675
+        ],
+        "labels": [
+          "id_039"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1680.149658,
+          1363.32251,
+          1775.247688,
+          1722.146027
+        ],
+        "labels": [
+          "id_040"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2238.253418,
+          1389.24231,
+          2307.088943,
+          1598.46608
+        ],
+        "labels": [
+          "id_041"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3217.594727,
+          1325.657104,
+          3290.014725,
+          1648.997101
+        ],
+        "labels": [
+          "id_042"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          873.282654,
+          1284.424438,
+          903.28265,
+          1398.424423
+        ],
+        "labels": [
+          "id_043"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          906.242737,
+          1333.882812,
+          941.242729,
+          1407.882797
+        ],
+        "labels": [
+          "id_044"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          962.083923,
+          1259.70459,
+          1004.923923,
+          1403.524582
+        ],
+        "labels": [
+          "id_045"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1624.724487,
+          1343.751343,
+          1678.549931,
+          1522.528717
+        ],
+        "labels": [
+          "id_027"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2568.720703,
+          1240.773438,
+          2611.169018,
+          1417.995148
+        ],
+        "labels": [
+          "id_035"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2514.209473,
+          1255.894897,
+          2553.425159,
+          1400.012543
+        ],
+        "labels": [
+          "id_036"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_014",
+    "split": "test",
+    "source": "datasets/raw/ntut/ntut_drone_test/ntut_drone_test/Drone_014/vott-csv-export/Drone_014.mp4_t-28.333333.jpg",
+    "visualization": "results/inspection/ntut_visuals/test/Drone_014/Drone_014.mp4_t-28.333333.jpg",
+    "unique_boxes": 17,
+    "boxes": [
+      {
+        "bbox": [
+          1537.263916,
+          1387.443726,
+          1598.048218,
+          1610.973099
+        ],
+        "labels": [
+          "id_028"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2603.266602,
+          1292.398926,
+          2701.242676,
+          1607.724243
+        ],
+        "labels": [
+          "id_029"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2711.55127,
+          1339.754517,
+          2780.551247,
+          1585.75444
+        ],
+        "labels": [
+          "id_030"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          816.419739,
+          1344.832642,
+          866.36282,
+          1527.643173
+        ],
+        "labels": [
+          "id_031"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1734.375366,
+          1234.281494,
+          1789.558178,
+          1455.012741
+        ],
+        "labels": [
+          "id_039"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1319.015991,
+          1371.510132,
+          1409.478935,
+          1713.57312
+        ],
+        "labels": [
+          "id_040"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3573.244629,
+          1417.71814,
+          3658.244606,
+          1795.718048
+        ],
+        "labels": [
+          "id_042"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1523.192139,
+          1240.438721,
+          1558.892136,
+          1374.058701
+        ],
+        "labels": [
+          "id_043"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1555.42981,
+          1302.287842,
+          1585.782688,
+          1362.993599
+        ],
+        "labels": [
+          "id_044"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1609.625854,
+          1237.543213,
+          1646.760815,
+          1362.53405
+        ],
+        "labels": [
+          "id_045"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1421.251709,
+          1369.100464,
+          1475.173267,
+          1547.531799
+        ],
+        "labels": [
+          "id_027"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3729.213623,
+          1173.72229,
+          3781.105415,
+          1390.122101
+        ],
+        "labels": [
+          "id_035"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3645.648926,
+          1213.03418,
+          3692.193504,
+          1388.388168
+        ],
+        "labels": [
+          "id_036"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2559.681677,
+          1226.488721,
+          2616.544413,
+          1434.331815
+        ],
+        "labels": [
+          "id_014"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2518.149902,
+          1213.648071,
+          2559.000881,
+          1446.60907
+        ],
+        "labels": [
+          "id_015"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2616.762737,
+          1227.6,
+          2673.964386,
+          1444.497205
+        ],
+        "labels": [
+          "id_016"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1074.179688,
+          1226.559448,
+          1103.759684,
+          1323.459435
+        ],
+        "labels": [
+          "id_046"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_014",
+    "split": "test",
+    "source": "datasets/raw/ntut/ntut_drone_test/ntut_drone_test/Drone_014/vott-csv-export/Drone_014.mp4_t-32.833333.jpg",
+    "visualization": "results/inspection/ntut_visuals/test/Drone_014/Drone_014.mp4_t-32.833333.jpg",
+    "unique_boxes": 11,
+    "boxes": [
+      {
+        "bbox": [
+          2033.80835,
+          1539.997559,
+          2132.646339,
+          1869.804321
+        ],
+        "labels": [
+          "id_028"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3778.850342,
+          1356.838379,
+          3880.621109,
+          1684.766388
+        ],
+        "labels": [
+          "id_029"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1336.901611,
+          1426.758545,
+          1393.001579,
+          1618.518433
+        ],
+        "labels": [
+          "id_031"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1683.131958,
+          1505.44873,
+          1758.103119,
+          1823.595581
+        ],
+        "labels": [
+          "id_040"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2484.000488,
+          1355.62146,
+          2520.407303,
+          1464.841896
+        ],
+        "labels": [
+          "id_043"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2555.750732,
+          1431.59668,
+          2582.738087,
+          1485.571388
+        ],
+        "labels": [
+          "id_044"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2697.680664,
+          1405.167847,
+          2753.098728,
+          1583.297333
+        ],
+        "labels": [
+          "id_045"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1334.17041,
+          1539.826782,
+          1417.402359,
+          1805.128601
+        ],
+        "labels": [
+          "id_027"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3188.706787,
+          1398.752441,
+          3230.921623,
+          1669.360352
+        ],
+        "labels": [
+          "id_015"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3237.102051,
+          1410.917358,
+          3277.751236,
+          1685.299347
+        ],
+        "labels": [
+          "id_016"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2324.591797,
+          1338.63855,
+          2365.922035,
+          1479.930283
+        ],
+        "labels": [
+          "id_039"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_024",
+    "split": "test",
+    "source": "datasets/raw/ntut/ntut_drone_test/ntut_drone_test/Drone_024/vott-csv-export/Drone_024.mp4_t-18.833333.jpg",
+    "visualization": "results/inspection/ntut_visuals/test/Drone_024/Drone_024.mp4_t-18.833333.jpg",
+    "unique_boxes": 11,
+    "boxes": [
+      {
+        "bbox": [
+          1958.373535,
+          937.306985,
+          2013.949001,
+          1043.189338
+        ],
+        "labels": [
+          "id_003",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1855.161957,
+          1204.659926,
+          1921.323225,
+          1307.895221
+        ],
+        "labels": [
+          "id_005",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1884.272915,
+          1458.777574,
+          1939.84838,
+          1564.659926
+        ],
+        "labels": [
+          "id_004",
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3366.28532,
+          1419.071691,
+          3429.800138,
+          1527.601103
+        ],
+        "labels": [
+          "id_010",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3787.070986,
+          1575.248162,
+          3840.0,
+          1670.542279
+        ],
+        "labels": [
+          "id_015",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3734.141971,
+          1506.424632,
+          3810.889042,
+          1614.954044
+        ],
+        "labels": [
+          "id_011",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3784.424535,
+          1469.365809,
+          3832.060648,
+          1601.71875
+        ],
+        "labels": [
+          "id_014",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3220.730531,
+          916.130515,
+          3271.013094,
+          1035.248162
+        ],
+        "labels": [
+          "id_006",
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3098.993797,
+          770.542279,
+          3154.569263,
+          860.542279
+        ],
+        "labels": [
+          "id_008",
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          545.168849,
+          193.483456,
+          592.804962,
+          264.954044
+        ],
+        "labels": [
+          "id_013",
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          367.856651,
+          159.071691,
+          412.846313,
+          227.895221
+        ],
+        "labels": [
+          "id_012",
+          "stand"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_024",
+    "split": "test",
+    "source": "datasets/raw/ntut/ntut_drone_test/ntut_drone_test/Drone_024/vott-csv-export/Drone_024.mp4_t-21.jpg",
+    "visualization": "results/inspection/ntut_visuals/test/Drone_024/Drone_024.mp4_t-21.jpg",
+    "unique_boxes": 24,
+    "boxes": [
+      {
+        "bbox": [
+          489.593384,
+          111.424632,
+          542.522398,
+          167.012868
+        ],
+        "labels": [
+          "id_020",
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          402.26051,
+          98.189338,
+          455.189524,
+          164.365809
+        ],
+        "labels": [
+          "id_019",
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          336.099242,
+          124.659926,
+          394.321158,
+          209.365809
+        ],
+        "labels": [
+          "id_018",
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          415.492764,
+          227.895221,
+          479.007581,
+          309.954044
+        ],
+        "labels": [
+          "id_021",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          362.563749,
+          460.836397,
+          434.017919,
+          513.777574
+        ],
+        "labels": [
+          "id_013",
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          203.776706,
+          397.306985,
+          275.230875,
+          458.189338
+        ],
+        "labels": [
+          "id_012",
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2006.009649,
+          0.248162,
+          2066.878015,
+          79.659926
+        ],
+        "labels": [
+          "id_029",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1878.980014,
+          1284.071691,
+          1926.616127,
+          1387.306985
+        ],
+        "labels": [
+          "id_003",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1765.182633,
+          1699.659926,
+          1847.222605,
+          1781.71875
+        ],
+        "labels": [
+          "id_005",
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1762.536182,
+          1784.365809,
+          1841.929704,
+          1847.895221
+        ],
+        "labels": [
+          "id_024",
+          "sit"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3379.517574,
+          2004.071691,
+          3450.971744,
+          2123.189338
+        ],
+        "labels": [
+          "id_010",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3411.274983,
+          1413.777574,
+          3448.325293,
+          1530.248162
+        ],
+        "labels": [
+          "id_006",
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3257.780841,
+          1228.483456,
+          3334.527912,
+          1305.248162
+        ],
+        "labels": [
+          "id_008",
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3273.659545,
+          1371.424632,
+          3337.174363,
+          1445.542279
+        ],
+        "labels": [
+          "id_016",
+          "sit"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2424.148863,
+          270.248162,
+          2503.542385,
+          341.71875
+        ],
+        "labels": [
+          "id_017",
+          "sit"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2418.855961,
+          344.365809,
+          2508.835286,
+          410.542279
+        ],
+        "labels": [
+          "id_033",
+          "sit"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2667.622329,
+          63.777574,
+          2709.965541,
+          156.424632
+        ],
+        "labels": [
+          "id_023",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2765.541006,
+          0.0,
+          2805.237767,
+          79.411765
+        ],
+        "labels": [
+          "id_032",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2720.551344,
+          0.0,
+          2752.308753,
+          74.365809
+        ],
+        "labels": [
+          "id_031",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2675.561682,
+          10.836397,
+          2725.844245,
+          82.306985
+        ],
+        "labels": [
+          "id_030",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          640.441075,
+          10.836397,
+          685.430737,
+          87.601103
+        ],
+        "labels": [
+          "id_028",
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          526.643694,
+          24.071691,
+          598.097864,
+          66.424632
+        ],
+        "labels": [
+          "id_027",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2418.855961,
+          312.601103,
+          2537.906459,
+          370.836397
+        ],
+        "labels": [
+          "id_026",
+          "sit"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          397.418351,
+          442.294629,
+          455.842335,
+          502.603257
+        ],
+        "labels": [
+          "id_025",
+          "sit"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_024",
+    "split": "test",
+    "source": "datasets/raw/ntut/ntut_drone_test/ntut_drone_test/Drone_024/vott-csv-export/Drone_024.mp4_t-9.833333.jpg",
+    "visualization": "results/inspection/ntut_visuals/test/Drone_024/Drone_024.mp4_t-9.833333.jpg",
+    "unique_boxes": 2,
+    "boxes": [
+      {
+        "bbox": [
+          1694.096191,
+          393.104462,
+          1750.450764,
+          539.072052
+        ],
+        "labels": [
+          "id_001",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1738.403442,
+          398.955322,
+          1803.762917,
+          555.625824
+        ],
+        "labels": [
+          "id_002",
+          "walk"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_050",
+    "split": "test",
+    "source": "datasets/raw/ntut/ntut_drone_test/ntut_drone_test/Drone_050/vott-csv-export/Drone_050.mp4_t-120.5.jpg",
+    "visualization": "results/inspection/ntut_visuals/test/Drone_050/Drone_050.mp4_t-120.5.jpg",
+    "unique_boxes": 2,
+    "boxes": [
+      {
+        "bbox": [
+          3154.285714,
+          1405.815691,
+          3184.308231,
+          1477.009346
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3119.327731,
+          1416.575342,
+          3146.218487,
+          1513.412204
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_050",
+    "split": "test",
+    "source": "datasets/raw/ntut/ntut_drone_test/ntut_drone_test/Drone_050/vott-csv-export/Drone_050.mp4_t-156.666667.jpg",
+    "visualization": "results/inspection/ntut_visuals/test/Drone_050/Drone_050.mp4_t-156.666667.jpg",
+    "unique_boxes": 4,
+    "boxes": [
+      {
+        "bbox": [
+          2516.97479,
+          1308.978829,
+          2560.0,
+          1419.265255
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2551.932773,
+          1311.668742,
+          2592.268908,
+          1405.815691
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2842.352941,
+          1201.382316,
+          2880.0,
+          1279.389788
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2976.504625,
+          1132.443905,
+          3051.824787,
+          1197.042077
+        ],
+        "labels": [
+          "block25",
+          "riding"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_050",
+    "split": "test",
+    "source": "datasets/raw/ntut/ntut_drone_test/ntut_drone_test/Drone_050/vott-csv-export/Drone_050.mp4_t-41.666667.jpg",
+    "visualization": "results/inspection/ntut_visuals/test/Drone_050/Drone_050.mp4_t-41.666667.jpg",
+    "unique_boxes": 1,
+    "boxes": [
+      {
+        "bbox": [
+          648.067227,
+          1066.886675,
+          685.714286,
+          1158.343711
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_005",
+    "split": "train",
+    "source": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_005/vott-csv-export/Drone_005.mp4_t-105.166667.jpg",
+    "visualization": "results/inspection/ntut_visuals/train/Drone_005/Drone_005.mp4_t-105.166667.jpg",
+    "unique_boxes": 40,
+    "boxes": [
+      {
+        "bbox": [
+          390.079156,
+          23.739742,
+          476.200528,
+          97.174678
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          802.955145,
+          256.705744,
+          868.812665,
+          325.076202
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          688.970976,
+          228.851114,
+          757.361478,
+          299.75381
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          547.124011,
+          284.560375,
+          633.245383,
+          347.866354
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          483.799472,
+          266.834701,
+          542.058047,
+          350.398593
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          407.810026,
+          365.592028,
+          471.134565,
+          413.704572
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          336.886544,
+          335.205158,
+          400.211082,
+          401.043376
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          227.968338,
+          332.672919,
+          324.221636,
+          408.640094
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          367.282322,
+          598.55803,
+          455.936675,
+          674.525205
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          311.556728,
+          606.154748,
+          379.94723,
+          664.396249
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          233.034301,
+          664.396249,
+          316.622691,
+          742.895662
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          35.461741,
+          717.573271,
+          121.583113,
+          785.943728
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          222.902375,
+          882.168816,
+          303.957784,
+          968.264947
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          146.912929,
+          866.975381,
+          220.369393,
+          935.345838
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          78.522427,
+          816.330598,
+          141.846966,
+          887.233294
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          20.263852,
+          907.491208,
+          101.319261,
+          975.861665
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          278.627968,
+          1054.361079,
+          359.683377,
+          1130.328253
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          245.699208,
+          1155.650645,
+          306.490765,
+          1224.021102
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          164.643799,
+          1201.23095,
+          258.364116,
+          1249.343494
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          772.559367,
+          580.832356,
+          848.548813,
+          651.735053
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          813.087071,
+          813.798359,
+          878.944591,
+          904.958968
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          843.48285,
+          980.926143,
+          922.005277,
+          1059.425557
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          833.350923,
+          1107.538101,
+          899.208443,
+          1168.311841
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          633.245383,
+          1077.151231,
+          709.234828,
+          1153.118406
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          433.139842,
+          1484.841735,
+          516.728232,
+          1553.212192
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          281.16095,
+          1540.550996,
+          347.01847,
+          1593.728019
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          230.501319,
+          1530.42204,
+          283.693931,
+          1591.19578
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          220.369393,
+          1867.209848,
+          309.023747,
+          1925.451348
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          595.25066,
+          1515.228605,
+          754.828496,
+          1592.778429
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          742.163588,
+          1381.01993,
+          899.208443,
+          1474.712778
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1585.646438,
+          33.868699,
+          1661.635884,
+          198.464244
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1433.667546,
+          0.0,
+          1502.058047,
+          122.497069
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3728.548813,
+          715.041032,
+          3840.0,
+          780.87925
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3541.108179,
+          1211.359906,
+          3731.081794,
+          1274.665885
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3723.48285,
+          1259.47245,
+          3840.0,
+          1337.971864
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3495.514512,
+          1312.649472,
+          3670.290237,
+          1391.148886
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3619.630607,
+          1388.616647,
+          3799.472296,
+          1474.712778
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3396.728232,
+          1492.438453,
+          3601.899736,
+          1588.66354
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3617.097625,
+          1619.05041,
+          3804.538259,
+          1687.420868
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3731.081794,
+          1760.855803,
+          3840.0,
+          1829.22626
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_005",
+    "split": "train",
+    "source": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_005/vott-csv-export/Drone_005.mp4_t-105.5.jpg",
+    "visualization": "results/inspection/ntut_visuals/train/Drone_005/Drone_005.mp4_t-105.5.jpg",
+    "unique_boxes": 43,
+    "boxes": [
+      {
+        "bbox": [
+          777.62533,
+          742.895662,
+          878.944591,
+          803.669402
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          813.087071,
+          980.926143,
+          876.411609,
+          1049.2966
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          856.147757,
+          1153.118406,
+          944.802111,
+          1203.763189
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          825.751979,
+          1236.682298,
+          896.675462,
+          1325.310668
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          623.113456,
+          1241.746776,
+          701.635884,
+          1299.988277
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          220.369393,
+          2011.547479,
+          306.490765,
+          2079.917937
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          271.029024,
+          1700.082063,
+          341.952507,
+          1750.726846
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          222.902375,
+          1672.227433,
+          281.16095,
+          1765.920281
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          443.271768,
+          1611.453693,
+          524.327177,
+          1692.485346
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          620.580475,
+          1667.162954,
+          790.290237,
+          1734.583822
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          775.092348,
+          1525.357562,
+          922.005277,
+          1611.453693
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          286.226913,
+          1218.956624,
+          387.546174,
+          1289.85932
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          240.633245,
+          1307.584994,
+          301.424802,
+          1381.01993
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          177.308707,
+          1343.036342,
+          253.298153,
+          1411.4068
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          243.166227,
+          1006.248535,
+          319.155673,
+          1082.215709
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          154.511873,
+          1006.248535,
+          233.034301,
+          1072.086753
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          81.055409,
+          948.007034,
+          154.511873,
+          1006.248535
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          25.329815,
+          1036.635404,
+          113.984169,
+          1102.473623
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          7.598945,
+          948.007034,
+          73.456464,
+          1013.845252
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          65.85752,
+          828.991794,
+          139.313984,
+          925.216882
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          230.501319,
+          810.31653,
+          316.622691,
+          879.636577
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          392.612137,
+          737.831184,
+          453.403694,
+          801.137163
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          324.221636,
+          712.508792,
+          392.612137,
+          783.411489
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          390.079156,
+          520.058617,
+          450.870712,
+          558.042204
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          331.82058,
+          487.139508,
+          392.612137,
+          565.638921
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          210.237467,
+          489.671747,
+          291.292876,
+          570.7034
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          549.656992,
+          398.511137,
+          615.514512,
+          466.881594
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          481.266491,
+          380.785463,
+          549.656992,
+          446.623681
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          676.306069,
+          345.334115,
+          749.762533,
+          421.30129
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          392.612137,
+          206.060961,
+          463.53562,
+          266.834701
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          397.6781,
+          114.900352,
+          476.200528,
+          188.335287
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          640.844327,
+          16.143025,
+          719.366755,
+          99.706917
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1418.469657,
+          168.077374,
+          1504.591029,
+          325.076202
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1580.580475,
+          246.576788,
+          1654.036939,
+          408.640094
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3487.915567,
+          1388.616647,
+          3655.092348,
+          1469.6483
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3688.021108,
+          1429.132474,
+          3840.0,
+          1505.099648
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3424.591029,
+          1487.373974,
+          3599.366755,
+          1576.002345
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3574.036939,
+          1565.873388,
+          3758.944591,
+          1636.776084
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3282.744063,
+          1677.291911,
+          3487.915567,
+          1773.516999
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3553.773087,
+          1791.242673,
+          3748.812665,
+          1869.742087
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3766.543536,
+          1634.243845,
+          3840.0,
+          1712.743259
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3677.889182,
+          1927.983587,
+          3840.0,
+          2006.483001
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3718.416887,
+          882.168816,
+          3817.203166,
+          942.942556
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_005",
+    "split": "train",
+    "source": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_005/vott-csv-export/Drone_005.mp4_t-115.jpg",
+    "visualization": "results/inspection/ntut_visuals/train/Drone_005/Drone_005.mp4_t-115.jpg",
+    "unique_boxes": 3,
+    "boxes": [
+      {
+        "bbox": [
+          547.124011,
+          1836.822978,
+          638.311346,
+          1927.983587
+        ],
+        "labels": [
+          "block75",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          757.361478,
+          1127.796014,
+          846.015831,
+          1287.327081
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1403.271768,
+          1016.377491,
+          1504.591029,
+          1213.892145
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_023",
+    "split": "train",
+    "source": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_023/vott-csv-export/Drone_023.mp4_t-42.833333.jpg",
+    "visualization": "results/inspection/ntut_visuals/train/Drone_023/Drone_023.mp4_t-42.833333.jpg",
+    "unique_boxes": 8,
+    "boxes": [
+      {
+        "bbox": [
+          3683.859407,
+          143.189338,
+          3720.909717,
+          204.071691
+        ],
+        "labels": [
+          "id_025",
+          "sit"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3734.141971,
+          58.483456,
+          3797.656788,
+          196.130515
+        ],
+        "labels": [
+          "id_027",
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3607.112336,
+          45.248162,
+          3705.031013,
+          174.954044
+        ],
+        "labels": [
+          "id_026",
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3143.98346,
+          744.071691,
+          3207.498277,
+          799.659926
+        ],
+        "labels": [
+          "id_022",
+          "sit"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3075.175741,
+          675.248162,
+          3157.215713,
+          794.365809
+        ],
+        "labels": [
+          "id_023",
+          "push",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2072.170917,
+          251.71875,
+          2135.685734,
+          360.248162
+        ],
+        "labels": [
+          "id_024",
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1826.050999,
+          961.130515,
+          1878.980014,
+          1082.895221
+        ],
+        "labels": [
+          "id_019",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1741.364576,
+          990.248162,
+          1794.293591,
+          1109.365809
+        ],
+        "labels": [
+          "id_020",
+          "walk"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_023",
+    "split": "train",
+    "source": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_023/vott-csv-export/Drone_023.mp4_t-45.333333.jpg",
+    "visualization": "results/inspection/ntut_visuals/train/Drone_023/Drone_023.mp4_t-45.333333.jpg",
+    "unique_boxes": 10,
+    "boxes": [
+      {
+        "bbox": [
+          3665.334252,
+          167.012868,
+          3715.616816,
+          227.895221
+        ],
+        "labels": [
+          "id_025",
+          "sit"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3723.556168,
+          84.954044,
+          3800.303239,
+          212.012868
+        ],
+        "labels": [
+          "id_027",
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3593.880083,
+          79.659926,
+          3673.273604,
+          190.836397
+        ],
+        "labels": [
+          "id_026",
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3345.113715,
+          834.071691,
+          3400.68918,
+          900.248162
+        ],
+        "labels": [
+          "id_022",
+          "sit"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3271.013094,
+          775.836397,
+          3366.28532,
+          892.306985
+        ],
+        "labels": [
+          "id_023",
+          "push",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1778.414886,
+          757.306985,
+          1823.404549,
+          884.365809
+        ],
+        "labels": [
+          "id_020",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1833.990351,
+          704.365809,
+          1910.737422,
+          847.306985
+        ],
+        "labels": [
+          "id_019",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2082.75672,
+          267.601103,
+          2130.392833,
+          394.659926
+        ],
+        "labels": [
+          "id_024",
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1826.050999,
+          69.071691,
+          1878.980014,
+          193.483456
+        ],
+        "labels": [
+          "id_029",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1759.889731,
+          42.601103,
+          1831.343901,
+          167.012868
+        ],
+        "labels": [
+          "id_028",
+          "walk"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_023",
+    "split": "train",
+    "source": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_023/vott-csv-export/Drone_023.mp4_t-9.666667.jpg",
+    "visualization": "results/inspection/ntut_visuals/train/Drone_023/Drone_023.mp4_t-9.666667.jpg",
+    "unique_boxes": 7,
+    "boxes": [
+      {
+        "bbox": [
+          746.299104,
+          1125.248162,
+          844.217781,
+          1209.954044
+        ],
+        "labels": [
+          "id_010",
+          "walk",
+          "watchphone"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1161.791868,
+          21.424632,
+          1220.013784,
+          116.71875
+        ],
+        "labels": [
+          "block50",
+          "id_018",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2101.281875,
+          1262.895221,
+          2159.50379,
+          1352.895221
+        ],
+        "labels": [
+          "id_009",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2140.978635,
+          1440.248162,
+          2178.028946,
+          1546.130515
+        ],
+        "labels": [
+          "id_008",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2000.716747,
+          1405.836397,
+          2048.35286,
+          1485.248162
+        ],
+        "labels": [
+          "id_007",
+          "stand",
+          "walk"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1990.130944,
+          1498.483456,
+          2050.999311,
+          1564.659926
+        ],
+        "labels": [
+          "id_006",
+          "stand"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3548.89042,
+          2046.424632,
+          3641.516196,
+          2112.601103
+        ],
+        "labels": [
+          "id_017",
+          "stand",
+          "watchphone"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_031",
+    "split": "train",
+    "source": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_031/vott-csv-export/Drone_031.mp4_t-116.666667.jpg",
+    "visualization": "results/inspection/ntut_visuals/train/Drone_031/Drone_031.mp4_t-116.666667.jpg",
+    "unique_boxes": 1,
+    "boxes": [
+      {
+        "bbox": [
+          315.981322,
+          464.759967,
+          422.507944,
+          614.519989
+        ],
+        "labels": [
+          "walk"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_031",
+    "split": "train",
+    "source": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_031/vott-csv-export/Drone_031.mp4_t-31.833333.jpg",
+    "visualization": "results/inspection/ntut_visuals/train/Drone_031/Drone_031.mp4_t-31.833333.jpg",
+    "unique_boxes": 2,
+    "boxes": [
+      {
+        "bbox": [
+          2734.425448,
+          1106.999945,
+          2840.95229,
+          1253.880011
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2656.794582,
+          534.307229,
+          2726.139955,
+          651.415663
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_031",
+    "split": "train",
+    "source": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_031/vott-csv-export/Drone_031.mp4_t-37.166667.jpg",
+    "visualization": "results/inspection/ntut_visuals/train/Drone_031/Drone_031.mp4_t-37.166667.jpg",
+    "unique_boxes": 2,
+    "boxes": [
+      {
+        "bbox": [
+          2204.671172,
+          171.0,
+          2282.406792,
+          271.8
+        ],
+        "labels": [
+          "riding"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1807.31377,
+          608.042169,
+          1867.990971,
+          720.813253
+        ],
+        "labels": [
+          "stand"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_049",
+    "split": "train",
+    "source": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_049/vott-csv-export/Drone_049.mp4_t-26.jpg",
+    "visualization": "results/inspection/ntut_visuals/train/Drone_049/Drone_049.mp4_t-26.jpg",
+    "unique_boxes": 56,
+    "boxes": [
+      {
+        "bbox": [
+          651.590271,
+          1821.199951,
+          746.450272,
+          1994.599945
+        ],
+        "labels": [
+          "id_010"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          739.082275,
+          1303.227173,
+          796.202274,
+          1470.507172
+        ],
+        "labels": [
+          "id_026"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          634.11853,
+          1282.804199,
+          692.258514,
+          1444.984161
+        ],
+        "labels": [
+          "id_027"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          604.011719,
+          1347.350464,
+          673.371719,
+          1502.390457
+        ],
+        "labels": [
+          "id_028"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1351.371704,
+          1114.437378,
+          1407.371696,
+          1236.437363
+        ],
+        "labels": [
+          "id_029"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          -28.308182,
+          1226.985474,
+          79.935013,
+          1378.52594
+        ],
+        "labels": [
+          "id_030"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          268.263062,
+          994.577942,
+          369.243057,
+          1166.957932
+        ],
+        "labels": [
+          "id_031"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          -17.868549,
+          1178.724976,
+          50.797832,
+          1308.774933
+        ],
+        "labels": [
+          "id_032"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          497.64798,
+          915.43866,
+          551.569546,
+          1008.575912
+        ],
+        "labels": [
+          "id_033"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          480.960297,
+          1008.58136,
+          500.487944,
+          1064.866928
+        ],
+        "labels": [
+          "id_034"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          470.229797,
+          989.773865,
+          531.613373,
+          1132.308609
+        ],
+        "labels": [
+          "id_035"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          467.252045,
+          999.988647,
+          507.621132,
+          1111.484215
+        ],
+        "labels": [
+          "id_036"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          466.102875,
+          1049.369629,
+          504.738091,
+          1121.928452
+        ],
+        "labels": [
+          "id_037"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          507.626892,
+          989.273804,
+          540.626884,
+          1097.273781
+        ],
+        "labels": [
+          "id_038"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          83.355827,
+          860.944946,
+          146.595818,
+          1011.904922
+        ],
+        "labels": [
+          "id_039"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          132.869354,
+          888.2453,
+          177.869354,
+          1040.2453
+        ],
+        "labels": [
+          "id_040"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          620.175293,
+          478.32843,
+          660.371372,
+          570.485291
+        ],
+        "labels": [
+          "id_041"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          598.73877,
+          463.095886,
+          636.431664,
+          565.809021
+        ],
+        "labels": [
+          "id_042"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          230.414124,
+          897.195374,
+          288.414116,
+          1015.195358
+        ],
+        "labels": [
+          "id_043"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          311.395935,
+          838.881042,
+          357.295929,
+          974.541031
+        ],
+        "labels": [
+          "id_044"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          322.219727,
+          916.982971,
+          360.455013,
+          982.669235
+        ],
+        "labels": [
+          "id_045"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          382.734406,
+          865.299744,
+          442.734398,
+          983.299728
+        ],
+        "labels": [
+          "id_046"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          464.032471,
+          803.806763,
+          530.332458,
+          969.046738
+        ],
+        "labels": [
+          "id_047"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2897.401123,
+          866.194519,
+          2965.04818,
+          1003.449417
+        ],
+        "labels": [
+          "id_048"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2266.033691,
+          497.72641,
+          2317.014076,
+          603.625378
+        ],
+        "labels": [
+          "id_049"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1608.167358,
+          677.728699,
+          1666.990879,
+          821.846329
+        ],
+        "labels": [
+          "id_050"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          153.159027,
+          875.48999,
+          191.159027,
+          1009.48999
+        ],
+        "labels": [
+          "id_052"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          172.1353,
+          875.248291,
+          214.975288,
+          979.288261
+        ],
+        "labels": [
+          "id_053"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          202.171814,
+          825.327148,
+          273.937057,
+          978.794357
+        ],
+        "labels": [
+          "id_054"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          240.910553,
+          779.150085,
+          299.050552,
+          939.290085
+        ],
+        "labels": [
+          "id_055"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          491.097229,
+          804.953369,
+          561.097229,
+          1030.953369
+        ],
+        "labels": [
+          "id_056"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          511.242279,
+          838.55304,
+          591.353073,
+          1046.633026
+        ],
+        "labels": [
+          "id_057"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          530.334595,
+          840.550354,
+          576.334591,
+          975.550339
+        ],
+        "labels": [
+          "id_058"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          560.123474,
+          867.995483,
+          622.123474,
+          1049.995483
+        ],
+        "labels": [
+          "id_059"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          537.180237,
+          821.454041,
+          614.700233,
+          1023.414032
+        ],
+        "labels": [
+          "id_060"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2311.48291,
+          476.800415,
+          2369.482903,
+          627.8004
+        ],
+        "labels": [
+          "id_061"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          327.222534,
+          797.437012,
+          368.022533,
+          985.117004
+        ],
+        "labels": [
+          "id_062"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          347.591827,
+          805.29303,
+          396.490612,
+          933.262192
+        ],
+        "labels": [
+          "id_063"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          377.386108,
+          824.070068,
+          408.143505,
+          899.041222
+        ],
+        "labels": [
+          "id_064"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          389.378387,
+          805.563049,
+          447.705917,
+          887.395706
+        ],
+        "labels": [
+          "id_065"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          -8.284211,
+          511.897949,
+          13.364427,
+          573.596569
+        ],
+        "labels": [
+          "id_070"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          -15.074534,
+          459.356689,
+          28.346204,
+          536.959717
+        ],
+        "labels": [
+          "id_071"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3373.621582,
+          415.963074,
+          3427.681576,
+          514.903061
+        ],
+        "labels": [
+          "id_072"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          14.438537,
+          414.907227,
+          40.306207,
+          494.357925
+        ],
+        "labels": [
+          "id_074"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3412.390137,
+          415.367249,
+          3456.086929,
+          518.366829
+        ],
+        "labels": [
+          "id_075"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2661.50415,
+          443.87912,
+          2720.504143,
+          564.879105
+        ],
+        "labels": [
+          "id_076"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3058.125488,
+          227.666347,
+          3099.405268,
+          309.969789
+        ],
+        "labels": [
+          "id_077"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1672.462402,
+          22.499376,
+          1717.56044,
+          79.36212
+        ],
+        "labels": [
+          "id_078"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3086.35514,
+          71.782477,
+          3137.673909,
+          156.616314
+        ],
+        "labels": [
+          "id_079"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3096.142736,
+          135.213806,
+          3132.030586,
+          212.084592
+        ],
+        "labels": [
+          "id_080"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3121.249243,
+          139.322228,
+          3158.130841,
+          218.610272
+        ],
+        "labels": [
+          "id_081"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1030.698242,
+          33.268593,
+          1067.500923,
+          81.978024
+        ],
+        "labels": [
+          "id_082"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1011.305603,
+          16.656391,
+          1046.693176,
+          66.520702
+        ],
+        "labels": [
+          "id_083"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1532.355957,
+          39.488743,
+          1558.853886,
+          121.190685
+        ],
+        "labels": [
+          "id_084"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1554.589478,
+          37.009335,
+          1598.707115,
+          110.538731
+        ],
+        "labels": [
+          "id_085"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          9.209068,
+          428.842346,
+          60.209068,
+          518.842346
+        ],
+        "labels": [
+          "id_086"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_049",
+    "split": "train",
+    "source": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_049/vott-csv-export/Drone_049.mp4_t-64.333333.jpg",
+    "visualization": "results/inspection/ntut_visuals/train/Drone_049/Drone_049.mp4_t-64.333333.jpg",
+    "unique_boxes": 42,
+    "boxes": [
+      {
+        "bbox": [
+          750.149597,
+          1190.794312,
+          809.149597,
+          1312.794312
+        ],
+        "labels": [
+          "id_061"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          705.704834,
+          1193.615967,
+          734.930498,
+          1274.79837
+        ],
+        "labels": [
+          "id_049"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          688.553467,
+          1656.249634,
+          763.063271,
+          1766.053558
+        ],
+        "labels": [
+          "id_080"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          912.442139,
+          1488.19751,
+          967.442139,
+          1612.19751
+        ],
+        "labels": [
+          "id_081"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          967.019653,
+          1554.898315,
+          1051.292046,
+          1729.685501
+        ],
+        "labels": [
+          "id_079"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1332.360352,
+          1268.78125,
+          1388.360348,
+          1402.781235
+        ],
+        "labels": [
+          "id_098"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1288.665283,
+          690.686218,
+          1318.461517,
+          769.50206
+        ],
+        "labels": [
+          "id_102"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1021.734924,
+          676.84259,
+          1074.664547,
+          796.215782
+        ],
+        "labels": [
+          "id_101"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          338.034821,
+          521.719177,
+          370.245548,
+          607.90464
+        ],
+        "labels": [
+          "id_112"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2141.360107,
+          179.50914,
+          2174.000107,
+          261.109138
+        ],
+        "labels": [
+          "id_099"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2164.565674,
+          173.865234,
+          2197.858471,
+          276.864822
+        ],
+        "labels": [
+          "id_100"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1780.131104,
+          153.319092,
+          1811.751099,
+          177.799088
+        ],
+        "labels": [
+          "id_120"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1816.7677,
+          136.009399,
+          1851.447701,
+          203.329399
+        ],
+        "labels": [
+          "id_121"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1965.582397,
+          102.922836,
+          1989.582394,
+          174.922829
+        ],
+        "labels": [
+          "id_122"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2009.254883,
+          89.338577,
+          2047.254883,
+          195.338577
+        ],
+        "labels": [
+          "id_123"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2344.614014,
+          266.300018,
+          2379.908131,
+          342.770599
+        ],
+        "labels": [
+          "id_124"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2464.387451,
+          272.099976,
+          2523.921211,
+          371.683723
+        ],
+        "labels": [
+          "id_125"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2566.706299,
+          216.132843,
+          2603.660118,
+          267.868191
+        ],
+        "labels": [
+          "id_119"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2540.408447,
+          502.110992,
+          2591.34642,
+          611.41539
+        ],
+        "labels": [
+          "id_078"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2185.056641,
+          874.613708,
+          2270.350761,
+          959.907829
+        ],
+        "labels": [
+          "id_106"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2482.479248,
+          864.305542,
+          2526.176044,
+          957.941536
+        ],
+        "labels": [
+          "id_109"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2444.592041,
+          873.933533,
+          2477.065002,
+          920.478111
+        ],
+        "labels": [
+          "id_107"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2537.243408,
+          891.809204,
+          2594.243408,
+          1029.809204
+        ],
+        "labels": [
+          "id_110"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2448.250732,
+          914.190857,
+          2485.250732,
+          1031.190857
+        ],
+        "labels": [
+          "id_108"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2269.558838,
+          1038.473389,
+          2318.558838,
+          1163.473389
+        ],
+        "labels": [
+          "id_097"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2228.128418,
+          1025.720215,
+          2277.128418,
+          1133.720215
+        ],
+        "labels": [
+          "id_096"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2645.46167,
+          306.516418,
+          2682.46167,
+          393.516418
+        ],
+        "labels": [
+          "id_115"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2618.941162,
+          251.577332,
+          2658.156845,
+          290.793015
+        ],
+        "labels": [
+          "id_116"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3541.6521,
+          335.990479,
+          3578.066093,
+          426.505257
+        ],
+        "labels": [
+          "id_105"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3453.581787,
+          336.236664,
+          3498.849091,
+          440.020233
+        ],
+        "labels": [
+          "id_095"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3346.793457,
+          429.431366,
+          3378.793453,
+          509.431358
+        ],
+        "labels": [
+          "id_126"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3372.996094,
+          433.178162,
+          3409.99609,
+          536.178154
+        ],
+        "labels": [
+          "id_127"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3401.270996,
+          446.299622,
+          3436.182018,
+          546.528046
+        ],
+        "labels": [
+          "id_129"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2745.067139,
+          185.340012,
+          2776.067135,
+          264.340004
+        ],
+        "labels": [
+          "id_132"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2787.506836,
+          210.211121,
+          2822.417866,
+          269.89772
+        ],
+        "labels": [
+          "id_128"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2668.657471,
+          257.007477,
+          2720.614208,
+          310.046646
+        ],
+        "labels": [
+          "id_117"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1961.827148,
+          65.685448,
+          2009.685543,
+          145.796242
+        ],
+        "labels": [
+          "id_130"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2053.884766,
+          52.728512,
+          2083.884764,
+          140.728504
+        ],
+        "labels": [
+          "id_131"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2062.416992,
+          28.365543,
+          2150.696548,
+          88.047497
+        ],
+        "labels": [
+          "id_133"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2759.727783,
+          226.133179,
+          2776.727783,
+          267.133179
+        ],
+        "labels": [
+          "id_118"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          662.760254,
+          255.230927,
+          749.474739,
+          305.908226
+        ],
+        "labels": [
+          "id_113"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          666.077087,
+          302.626709,
+          719.117081,
+          377.0867
+        ],
+        "labels": [
+          "id_114"
+        ],
+        "future_class": "person"
+      }
+    ]
+  },
+  {
+    "sequence": "Drone_049",
+    "split": "train",
+    "source": "datasets/raw/ntut/ntut_drone_train/ntut_drone_train/Drone_049/vott-csv-export/Drone_049.mp4_t-9.5.jpg",
+    "visualization": "results/inspection/ntut_visuals/train/Drone_049/Drone_049.mp4_t-9.5.jpg",
+    "unique_boxes": 55,
+    "boxes": [
+      {
+        "bbox": [
+          726.06488,
+          1501.822754,
+          806.803062,
+          1671.949631
+        ],
+        "labels": [
+          "id_006"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1827.061768,
+          1242.05481,
+          1949.100677,
+          1441.56189
+        ],
+        "labels": [
+          "id_007"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1367.790649,
+          1016.984985,
+          1454.065163,
+          1207.181061
+        ],
+        "labels": [
+          "id_008"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          145.926208,
+          1037.80127,
+          224.466194,
+          1198.961243
+        ],
+        "labels": [
+          "id_009"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1305.075806,
+          610.390808,
+          1378.124634,
+          770.905991
+        ],
+        "labels": [
+          "id_010"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          763.051147,
+          613.09375,
+          856.437439,
+          805.172379
+        ],
+        "labels": [
+          "id_011"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          579.903809,
+          644.217957,
+          647.751022,
+          762.008255
+        ],
+        "labels": [
+          "id_012"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          548.62915,
+          632.441345,
+          616.62915,
+          791.441345
+        ],
+        "labels": [
+          "id_013"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          112.008057,
+          568.227661,
+          180.008057,
+          695.227661
+        ],
+        "labels": [
+          "id_014"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          73.934761,
+          560.962585,
+          120.993584,
+          702.139053
+        ],
+        "labels": [
+          "id_015"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          533.453796,
+          606.271423,
+          584.434189,
+          776.859665
+        ],
+        "labels": [
+          "id_016"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1322.66333,
+          442.71286,
+          1372.66333,
+          567.71286
+        ],
+        "labels": [
+          "id_017"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1302.524048,
+          496.143036,
+          1356.349499,
+          629.745499
+        ],
+        "labels": [
+          "id_018"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1226.12146,
+          463.545349,
+          1286.675095,
+          602.914825
+        ],
+        "labels": [
+          "id_019"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3523.594482,
+          1568.417969,
+          3621.633698,
+          1753.712082
+        ],
+        "labels": [
+          "id_020"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          -19.977884,
+          420.756409,
+          65.334898,
+          550.806381
+        ],
+        "labels": [
+          "id_021"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          230.125153,
+          326.910889,
+          297.125153,
+          454.910889
+        ],
+        "labels": [
+          "id_022"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1102.002686,
+          292.726288,
+          1175.532097,
+          439.78511
+        ],
+        "labels": [
+          "id_023"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1033.351807,
+          254.271805,
+          1082.371414,
+          361.922707
+        ],
+        "labels": [
+          "id_024"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          245.687103,
+          303.187775,
+          300.687103,
+          483.187775
+        ],
+        "labels": [
+          "id_025"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1816.660278,
+          180.939758,
+          1881.366158,
+          310.351517
+        ],
+        "labels": [
+          "id_026"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1788.280762,
+          194.963608,
+          1822.204369,
+          293.907455
+        ],
+        "labels": [
+          "id_027"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1752.622681,
+          209.491074,
+          1796.967262,
+          322.200218
+        ],
+        "labels": [
+          "id_028"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2139.190674,
+          154.045288,
+          2196.053417,
+          279.535484
+        ],
+        "labels": [
+          "id_029"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          961.61261,
+          168.921875,
+          1016.514572,
+          296.372856
+        ],
+        "labels": [
+          "id_030"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1024.753784,
+          164.976532,
+          1101.647293,
+          312.996536
+        ],
+        "labels": [
+          "id_031"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1146.975098,
+          94.679642,
+          1206.97509,
+          176.679634
+        ],
+        "labels": [
+          "id_032"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1436.392944,
+          70.721046,
+          1473.112946,
+          136.001045
+        ],
+        "labels": [
+          "id_033"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1453.000244,
+          88.815033,
+          1481.56024,
+          160.215027
+        ],
+        "labels": [
+          "id_034"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1476.92041,
+          71.985321,
+          1519.760403,
+          169.905304
+        ],
+        "labels": [
+          "id_035"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1483.727417,
+          107.876251,
+          1552.180412,
+          179.641487
+        ],
+        "labels": [
+          "id_036"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1500.28064,
+          94.619133,
+          1548.220634,
+          182.339119
+        ],
+        "labels": [
+          "id_037"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1533.111694,
+          47.359596,
+          1568.111694,
+          171.359596
+        ],
+        "labels": [
+          "id_038"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1114.155755,
+          5.294118,
+          1145.913163,
+          132.498631
+        ],
+        "labels": [
+          "id_039"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1160.01001,
+          61.663586,
+          1216.296474,
+          112.537891
+        ],
+        "labels": [
+          "id_040"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          853.918518,
+          0.0,
+          909.918518,
+          94.878304
+        ],
+        "labels": [
+          "id_041"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          815.106823,
+          0.0,
+          849.426109,
+          91.612434
+        ],
+        "labels": [
+          "id_042"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1219.515503,
+          49.096439,
+          1255.790012,
+          116.743496
+        ],
+        "labels": [
+          "id_043"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1251.002686,
+          53.188847,
+          1281.777714,
+          114.738903
+        ],
+        "labels": [
+          "id_044"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1290.148804,
+          46.061672,
+          1320.906204,
+          104.692966
+        ],
+        "labels": [
+          "id_045"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1327.096069,
+          0.0,
+          1383.096069,
+          98.18866
+        ],
+        "labels": [
+          "id_046"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1387.84668,
+          0.0,
+          1427.84668,
+          97.699173
+        ],
+        "labels": [
+          "id_047"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          3554.183322,
+          0.0,
+          3601.819435,
+          69.071691
+        ],
+        "labels": [
+          "id_048"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          2426.795314,
+          0.0,
+          2485.017229,
+          50.542279
+        ],
+        "labels": [
+          "id_049"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1029.469331,
+          0.0,
+          1092.984149,
+          45.248162
+        ],
+        "labels": [
+          "id_050"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          82.039972,
+          0.0,
+          148.201241,
+          71.71875
+        ],
+        "labels": [
+          "id_051"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1143.266713,
+          16.130515,
+          1175.024121,
+          129.954044
+        ],
+        "labels": [
+          "id_052"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1161.791868,
+          0.0,
+          1204.135079,
+          105.882353
+        ],
+        "labels": [
+          "id_053"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1185.609924,
+          0.248162,
+          1222.660234,
+          82.306985
+        ],
+        "labels": [
+          "id_054"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1209.427981,
+          0.248162,
+          1243.83184,
+          74.365809
+        ],
+        "labels": [
+          "id_055"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1434.376292,
+          0.0,
+          1468.780152,
+          90.0
+        ],
+        "labels": [
+          "id_056"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1455.547898,
+          0.0,
+          1492.598208,
+          92.647059
+        ],
+        "labels": [
+          "id_057"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1466.133701,
+          0.0,
+          1495.244659,
+          74.117647
+        ],
+        "labels": [
+          "id_058"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1532.294969,
+          0.0,
+          1558.759476,
+          87.352941
+        ],
+        "labels": [
+          "id_059"
+        ],
+        "future_class": "person"
+      },
+      {
+        "bbox": [
+          1484.658856,
+          0.0,
+          1524.355617,
+          73.869485
+        ],
+        "labels": [
+          "id_060"
+        ],
+        "future_class": "person"
+      }
+    ]
+  }
+]
